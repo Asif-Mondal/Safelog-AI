@@ -1,0 +1,2 @@
+# Keep the code compatible with Python 3.9+ (do not let auto-fixes use 3.11-only features)
+target-version = "py39"

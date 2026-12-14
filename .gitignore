@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# generated data: raw logs and the placeholder->real-value mapping must NEVER be committed
+data/

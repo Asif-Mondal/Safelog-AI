@@ -1,0 +1,21 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+  safelog:
+    build: .
+    depends_on:
+      - ollama
+    environment:
+      OLLAMA_URL: http://ollama:11434
+      SAFELOG_MODEL: mistral
+    volumes:
+      - ./data:/app/data
+    command: ["demo"]
+
+volumes:
+  ollama_data:
