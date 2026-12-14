@@ -82,9 +82,3 @@ Regex sanitizing is not perfect; review rules for your own log formats. This rep
 - [ ] Real tokenizer instead of the heuristic
 - [ ] Optional Slack or Jira output
 
-## Acknowledgements
-The general idea of "sanitize before sending logs to an LLM" was inspired by a YouTube walkthrough
-on the topic. The code, architecture and tests in this repository are written from scratch.
-
-## License
-MIT
